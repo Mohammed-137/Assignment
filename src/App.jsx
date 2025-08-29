@@ -2,7 +2,7 @@ import { useState, useEffect } from "react"
 import Nav from "./assets/components/Nav"
 import SearchBar from "./assets/components/SearchBar"
 import Filters from "./assets/components/Filters"
-import ProductList from "./assets/components/ProductList"
+import ProductList from "./assets/components/Productlist"
 import fetchProducts from "./assets/components/DataSource/ProductsApi";
 export default function App() {
   const [searchTerm, setSearchTerm] = useState("")
