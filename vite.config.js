@@ -7,5 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base:"/Assignment-10",
+  base:"/Assignment",
 })
