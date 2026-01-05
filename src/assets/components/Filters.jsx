@@ -1,6 +1,7 @@
 // src/assets/components/Filters.jsx
 
 function Filters({ category, setCategory, sortOption, setSortOption }) {
+  
   return (
     <div className="flex flex-col md:flex-row gap-4 mt-4">
       {/* Category Filter */}
